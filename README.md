@@ -22,8 +22,8 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 ## PROGRAM
 
 new.html
-'''
 
+```
 <!doctype html>
 <html>
   <head>
@@ -177,7 +177,7 @@ new.html
 
   </body>
 </html>
-'''
+```
 
 ## OUTPUT
 
